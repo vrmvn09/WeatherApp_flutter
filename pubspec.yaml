@@ -1,0 +1,58 @@
+name: weather_app
+description: A modern Flutter weather application.
+
+publish_to: 'none'
+
+version: 1.0.0+1
+
+environment:
+  sdk: ">=3.0.0 <4.0.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+  
+  # State Management
+  get: ^4.6.6
+  
+  # HTTP Client
+  dio: ^5.4.0
+  
+  # Date & Time formatting
+  intl: ^0.19.0
+  
+  # Location services
+  geolocator: ^10.1.0
+  geocoding: ^2.1.1
+  
+  # Permissions
+  permission_handler: ^11.2.0
+  
+  # Icons
+  cupertino_icons: ^1.0.6
+  
+  # Weather icons
+  weather_icons: ^3.0.0
+  
+  # Charts
+  fl_chart: ^0.66.0
+  
+  # Animations
+  lottie: ^2.7.0
+  
+  # Shared preferences
+  shared_preferences: ^2.2.2
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+
+# For information on the generic Dart part of this file, see the
+# following page: https://dart.dev/tools/pub/pubspec
+
+# The following section is specific to Flutter.
+flutter:
+  uses-material-design: true
+
+  assets:
+    - assets/images/
